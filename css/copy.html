@@ -1,0 +1,1397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Learn Bootstrap</title>
+    <link rel="stylesheet" href="css/bootstrap.css"> 
+    <link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Khand:wght@400;500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</head>
+<body id="main">
+    <div class="container">
+        <div class="row logo-heading g-0">
+            <div class="col-md-4 logo">
+                <a href="/"><img src="images/logo.png" class="img-fluid" alt="techkagajlogo"></a>
+            </div>
+        </div>
+    </div>
+
+    <!--Navbar-->
+    <section id="navbar">
+        <div class="nav-container">
+            <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a href="/" class="nav-link active">
+                            <i class="fa-solid fa-house"></i>
+                        </a>
+                    </li>
+                    <li class="line-seperator"></li>
+                    <li class="nav-item"><a class="nav-link" href="#">टेक अपडेट</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">टिप्स</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">रिभ्यू</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">टेलिकम</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">इन्टरनेट</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">ग्याजेट्स</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">टेक्नोलोजी</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">सोसल मिडिया</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">स्टार्टअप</a></li>
+                </ul>
+
+                <div class="nav-side">
+                    <div class="nav-date">
+                        <a href="#">22 आश्विन 2082, आईतवार</a>
+                    </div>
+
+                    <button type="button" class="nav-search-btn btn" data-bs-toggle="modal" data-bs-target="#searchModal" aria-label="Search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+
+                    <button class="btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasMenu" aria-controls="offcanvasMenu" aria-label="Menu">
+                        <div class="hamburger">
+                        <div class="bar-top"></div>
+                        <div class="bar-middle"></div>
+                        <div class="bar-bottom"></div>
+                        </div>
+                    </button>
+                </div>
+
+            </div>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Search Modal -->
+    <div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content" style="font-family: 'Mukta', sans-serif;">
+            <div class="modal-header">
+                <h5 class="modal-title" id="searchModalLabel">Search</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <input type="text" class="form-control" placeholder="Search...">
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary">Search</button>
+            </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Offcanvas Menu -->
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasMenu" aria-labelledby="offcanvasLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasLabel">Menu</h5>
+            <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body" style="font-family: 'Mukta', sans-serif;">
+            <ul class="list-unstyled">
+            <li><a href="#" class="d-block py-2">टेक अपडेट</a></li>
+            <li><a href="#" class="d-block py-2">टिप्स</a></li>
+            <li><a href="#" class="d-block py-2">रिभ्यू</a></li>
+            <li><a href="#" class="d-block py-2">टेलिकम</a></li>
+            <li><a href="#" class="d-block py-2">इन्टरनेट</a></li>
+            <li><a href="#" class="d-block py-2">ग्याजेट्स</a></li>
+            <li><a href="#" class="d-block py-2">टेक्नोलोजी</a></li>
+            <li><a href="#" class="d-block py-2">सोसल मिडिया</a></li>
+            <li><a href="#" class="d-block py-2">स्टार्टअप</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Marquee -->
+    <section id="marquee">
+        <div class="marq-container">
+            <div class="row marquee-container g-0">
+            <div class="col-md-12">
+                <div class="marquee-wrap">
+                <div class="marquee-heading"><h3>Trending: </h3></div>
+
+                <marquee 
+                    class="marquee-content" direction="left" onmouseover="this.stop();" onmouseout="this.start();">
+                    <span class="marquee-span">
+                        <img src="images/penlike-logo.png" class="penlike-logo" alt="logo">
+                        <a href="">चार्जिङ स्टेसनमार्फत युवालाई रोजगारी सिर्जना गर्न सकिन्छ : मन्त्री घिसिङ</a>
+                    </span>
+
+                    <span class="marquee-span">
+                        <img src="images/penlike-logo.png" class="penlike-logo" alt="logo">
+                        <a href="">पर्वको बेला टाटा जेन्युइन पार्ट्सको मेला : प्रत्येक खरिदमा पर्न सक्छ बजाज पल्सर १५० सिसि फेला" योजना सार्वजनिक</a>
+                    </span>
+
+                    <span class="marquee-span">
+                        <img src="images/penlike-logo.png" class="penlike-logo" alt="logo">
+                        <a href="">संविधान दिवसमा टेलिकमको 'अफर' </a>
+                    </span>
+
+                    <span class="marquee-span">
+                        <img src="images/penlike-logo.png" class="penlike-logo" alt="logo">
+                        <a href="">कोरला नाकाबाट सयौँ विद्युतीय सवारीसाधन भित्रिए </a>
+                    </span>
+
+                    <span class="marquee-span">
+                        <img src="images/penlike-logo.png" class="penlike-logo" alt="logo">
+                        <a href="">दशैं लक्षित अफरसहित भिभो र दराजबीच सहकार्य </a>
+                    </span>
+                </marquee>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Home Upper Part-->
+    <div class="container mb-5">
+        <div class="gap"></div>
+    </div>
+
+    <section id="upperpart">
+        <div class="row">
+            <hr>
+        </div>
+    </section>
+
+    <div class="home-upper">
+        <div class="home-upper-container">
+            <div class="row">
+                <div class="col-md-9">
+                    <section class="advertisement">
+                        <img src="images/slide.gif" alt="advertisement">
+                        <a href="/"></a>
+                    </section>
+
+                    <section>
+                    <div class="container">
+                        <div class="row">
+                            <div class="sec-title">
+                                <h2>
+                                    <img src="images/penlike-logo.png" alt="small-logo" class="small-logo">
+                                    <a href="">टेक अपडेट</a>
+                                </h2>
+                                <hr>
+                                <div class="arrow">
+                                    <a href="">थप समाचार
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cards-container">
+                        <div class="row">
+                            <div class="col-md-4">
+                                <div class="card">
+                                    <img src="images/1-1.jpg" alt="">
+                                    <div class="card-body">
+                                        <h3 class="card-title">चार्जिङ स्टेसनमार्फत युवालाई रोजगारी सिर्जना गर्न सकिन्छ : मन्त्री घिसिङ</h3>
+                                    </div>
+                                </div>
+                            </div>
+
+                            
+                            <div class="col-md-4">
+                                <div class="card">
+                                    <img src="images/1-2.png" alt="">
+                                    <div class="card-body">
+                                        <h3 class="card-title">“पर्वको बेला टाटा जेन्युइन पार्ट्सको मेला : प्रत्येक खरिदमा पर्न सक्छ बजाज पल्सर १५० सिसि फेला” योजना सार्वजनिक"</h3>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="card">
+                                    <img src="images/1-3.jpg" alt="">
+                                    <div class="card-body">
+                                        <h3 class="card-title">संविधान दिवसमा टेलिकमको ‘अफर’</h3>
+                                    </div>
+                                </div>
+                            </div>
+
+                            
+                            <div class="col-md-4">
+                                <div class="card">
+                                    <img src="images/2-1.jpg" alt="">
+                                    <div class="card-body">
+                                        <h3 class="card-title">कोरला नाकाबाट सयौँ विद्युतीय सवारीसाधन भित्रिए</h3>
+                                    </div>
+                                </div>
+                            </div>
+
+                            
+                            <div class="col-md-4">
+                                <div class="card">
+                                    <img src="images/2-2.jpg" alt="">
+                                    <div class="card-body">
+                                        <h3 class="card-title">दशैं लक्षित अफरसहित भिभो र दराजबीच सहकार्य</h3>
+                                    </div>
+                                </div>
+                            </div>
+
+                            
+                            <div class="col-md-4">
+                                <div class="card">
+                                    <img src="images/2-3.jpg" alt="">
+                                    <div class="card-body">
+                                        <h3 class="card-title">भायानेटको इन्टरनेट र टिभी सेवा आंशिक रूपमा पुनः सुरु</h3>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="card">
+                                    <img src="images/3-1.jpg" alt="">
+                                    <div class="card-body">
+                                        <h3 class="card-title">एप्पलले सार्वजनिक गर्‍यो आईफोन १७ सिरिज</h3>
+                                    </div>
+                                </div>
+                            </div>
+
+                            
+                            <div class="col-md-4">
+                                <div class="card">
+                                    <img src="images/3-2.jpg" alt="">
+                                    <div class="card-body">
+                                        <h3 class="card-title">रियलमीको नोट ७० सार्वजनिक : एकचोटी चार्ज गरेपछि दुई दिनसम्म चल्ने सुविधा</h3>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="card">
+                                    <img src="images/3-3.jpg" alt="">
+                                    <div class="card-body">
+                                        <h3 class="card-title">ग्लोबल आइएमई बैंक युरो मनी अवार्ड फर एक्सलेन्स २०२५ मा बेस्ट बैंक अवार्डबाट सम्मानित</h3>
+                                    </div>
+                                </div>
+                            </div>
+
+                        
+                        </div>
+                    </div>    
+                    </section>
+
+                    <section>
+                        <div class="lower-cards-container">
+                            <div class="row">
+                                <div class="sec-title">
+                                    <h2>
+                                        <img src="images/penlike-logo.png" alt="small-logo" class="small-logo">
+                                        <a href="">टेक अपडेट</a>
+                                    </h2>
+                                    <div class="arrow">
+                                        <a href="">थप समाचार
+                                        <i class="fa-solid fa-arrow-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="row cards-height">
+                            
+                                <div class="row row-cols-1 row-cols-md-2">
+                                <!-- CARD 1 -->
+                                    <div class="col margintop-10">
+                                        <div class="card-body">
+                                        <div class="side-post">
+                                            <div class="row">
+                                            <div class="col-md-5">
+                                                <a><img src="images/1.1.1.jpg" alt=""></a>
+                                            </div>
+                                            <div class="col-md-7">
+                                                <h3>
+                                                <a href="#">
+                                                    <div class="card-title">
+                                                    स्मार्टफोन मर्मत सहज बनाउन ७ वर्षसम्म पाटपुर्जा उपलब्ध गराउने नियम लागु हुँदै
+                                                    </div>
+                                                </a>
+                                                </h3>
+                                            </div>
+                                            </div>
+                                        </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- CARD 2 -->
+                                    <div class="col margintop-10">
+                                        <div class="card-body">
+                                        <div class="side-post">
+                                            <div class="row">
+                                            <div class="col-md-5">
+                                                <a><img src="images/1.1.2.jpg" alt=""></a>
+                                            </div>
+                                            <div class="col-md-7">
+                                                <h3>
+                                                <a href="#">
+                                                    <div class="card-title">
+                                                        ल्यापटप किन्दै हुनुहुन्छ ? यी कुरामा विशेष ध्यान दिनुहोस्
+                                                    </div>
+                                                </a>
+                                                </h3>
+                                            </div>
+                                            </div>
+                                        </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- CARD 3 -->
+                                    <div class="col margintop-10">
+                                        <div class="card-body">
+                                        <div class="side-post">
+                                            <div class="row">
+                                            <div class="col-md-5">
+                                                <a><img src="images/2.1.1.jpg" alt=""></a>
+                                            </div>
+                                            <div class="col-md-7">
+                                                <h3>
+                                                <a href="#">
+                                                    <div class="card-title">
+                                                        एटिएमको सुरक्षित प्रयोग तथा सावधानीका उपाएहरु ।
+                                                    </div>
+                                                </a>
+                                                </h3>
+                                            </div>
+                                            </div>
+                                        </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- CARD 4 -->
+                                    <div class="col margintop-10">
+                                        <div class="card-body">
+                                        <div class="side-post">
+                                            <div class="row">
+                                            <div class="col-md-5">
+                                                <a><img src="images/2.1.2.jpg" alt=""></a>
+                                            </div>
+                                            <div class="col-md-7">
+                                                <h3>
+                                                <a href="#">
+                                                    <div class="card-title">
+                                                        यसरी बुझ्नुहोस् स्थिर र गतिशिल वेबसाइटको अन्तर
+                                                    </div>
+                                                </a>
+                                                </h3>
+                                            </div>
+                                            </div>
+                                        </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- CARD 5 -->
+                                    <div class="col margintop-10">
+                                        <div class="card-body">
+                                        <div class="side-post">
+                                            <div class="row">
+                                            <div class="col-md-5">
+                                                <a><img src="images/3.1.1.jpg" alt=""></a>
+                                            </div>
+                                            <div class="col-md-7">
+                                                <h3>
+                                                <a href="#">
+                                                    <div class="card-title">
+                                                        कस्ता छन् त वर्डप्रेसका विशेषता ?
+                                                    </div>
+                                                </a>
+                                                </h3>
+                                            </div>
+                                            </div>
+                                        </div>
+                                        </div>
+                                    </div>
+
+                                    
+                                    <!-- CARD 6 -->
+                                    <div class="col margintop-10">
+                                        <div class="card-body">
+                                        <div class="side-post">
+                                            <div class="row">
+                                            <div class="col-md-5">
+                                                <a><img src="images/3.1.2.png" alt=""></a>
+                                            </div>
+                                            <div class="col-md-7">
+                                                <h3>
+                                                <a href="#">
+                                                    <div class="card-title">
+                                                        बजारमा के के छन् कन्फरेन्सिंग प्लेटफर्म ? जुम कि गुगल मिट रोज्ने ?  
+                                                    </div>
+                                                </a>
+                                                </h3>
+                                            </div>
+                                            </div>
+                                        </div>
+                                        </div>
+                                    </div>
+
+                                    
+                                    <!-- CARD 7 -->
+                                    <div class="col margintop-10">
+                                        <div class="card-body">
+                                        <div class="side-post">
+                                            <div class="row">
+                                            <div class="col-md-5">
+                                                <a><img src="images/4.1.1.jpg" alt=""></a>
+                                            </div>
+                                            <div class="col-md-7">
+                                                <h3>
+                                                <a href="#">
+                                                    <div class="card-title">
+                                                        स्टाइलस पेन के हो अनि किन आवश्यक?
+                                                    </div>
+                                                </a>
+                                                </h3>
+                                            </div>
+                                            </div>
+                                        </div>
+                                        </div>
+                                    </div>
+
+                                    
+                                    <!-- CARD 8 -->
+                                    <div class="col margintop-10">
+                                        <div class="card-body">
+                                        <div class="side-post">
+                                            <div class="row">
+                                            <div class="col-md-5">
+                                                <a><img src="images/4.1.2.jpg" alt=""></a>
+                                            </div>
+                                            <div class="col-md-7">
+                                                <h3>
+                                                <a href="#">
+                                                    <div class="card-title">
+                                                        के कस्ता छन् कारमा हुने विभिन्न सेन्सरहरु ?
+                                                    </div>
+                                                </a>
+                                                </h3>
+                                            </div>
+                                            </div>
+                                        </div>
+                                        </div>
+                                    </div>
+
+                                    
+                                    <!-- CARD 9 -->
+                                    <div class="col margintop-10">
+                                        <div class="card-body">
+                                        <div class="side-post">
+                                            <div class="row">
+                                            <div class="col-md-5">
+                                                <a><img src="images/5.1.1.jpeg" alt=""></a>
+                                            </div>
+                                            <div class="col-md-7">
+                                                <h3>
+                                                <a href="#">
+                                                    <div class="card-title">
+                                                        कुन प्रोग्रामिङ भाषा सिक्ने ?
+                                                    </div>
+                                                </a>
+                                                </h3>
+                                            </div>
+                                            </div>
+                                        </div>
+                                        </div>
+                                    </div>
+
+                                    
+                                    <!-- CARD 10 -->
+                                    <div class="col margintop-10">
+                                        <div class="card-body">
+                                        <div class="side-post">
+                                            <div class="row">
+                                            <div class="col-md-5">
+                                                <a><img src="images/5.1.2.jpg   " alt=""></a>
+                                            </div>
+                                            <div class="col-md-7">
+                                                <h3>
+                                                <a href="#">
+                                                    <div class="card-title">
+                                                        कम्प्युटर अत्याधिक तातेको समयमा कसरी कुल गर्ने?
+                                                    </div>
+                                                </a>
+                                                </h3>
+                                            </div>
+                                            </div>
+                                        </div>
+                                        </div>
+                                    </div>
+
+
+                                </div>
+                            </div> 
+                    </section>
+
+                    <div class="advertisement">
+                        <section class="widget">
+                            <a href="">
+                                <img src="https://newspolar.com/wp-content/uploads/2024/11/1000-x-100.gif" alt="" width="1000" height="100" decoding="async">
+                            </a>
+                        </section>
+                    </div>
+                </div>
+
+                <!-- sticky side -->
+                <div class="col-md-3">
+                    <div class="sticky-side">
+
+                        <div class="row">
+                        <div class="sec-title">
+                            <h2>
+                                <img src="images/penlike-logo.png" alt="small-logo" class="small-logo">
+                                <a href="">ट्रेंडिंग</a>
+                            </h2>
+                        </div>
+
+                        <div class="tab-content" id="pills-tabContent">
+                            <div class="tab-pane fade show active" id="pills-home" role="tabpanel">
+
+                            <div class="side-post">
+                                <a href="" class="d-flex">
+                                    <img src="images/1-1.jpg" alt="NTC Image">
+                                    <h3 class="title">
+                                        चार्जिङ स्टेसनमार्फत युवालाई रोजगारी सिर्जना गर्न सकिन्छ : मन्त्री घिसिङ
+                                    </h3>
+                                </a>
+                            </div>
+                            <hr>
+
+                            <div class="side-post">
+                                <a href="" class="d-flex">
+                                    <img src="images/nepal_tele_office.jpg" alt="NTC Image">
+                                    <h3 class="title">नेपाल टेलिकम सम्बन्धी गुनासो छ ? यी नम्बरमा गर्नुहोस् नि:शुल्क फो</h3>
+                                </a>
+                            </div>
+                            <hr>
+
+                            <div class="side-post">
+                                <a href="#" class="d-flex">
+                                    <img src="images/nepal_tele_phone.jpg" alt="">
+                                    <h3 class="title">सिमकार्ड कसको नाममा छ कसरी थाहा पाउने ?</h3>
+                                </a>
+                            </div>
+                            <hr>
+
+                            <div class="side-post">
+                                <a href="#" class="d-flex">
+                                    <img src="images/photo.jpg" alt="">
+                                    <h3 class="title">नेपाली समाजमा सामाजिक सञ्जालको महत्त्व र बढ्दो चुनौती !</h3>
+                                </a>
+                            </div>
+                            <hr>
+
+                                    </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <!-- Logo Row -->
+                <div class="row">
+                    <div class="sec-title">
+                        <h2>
+                            <img src="images/penlike-logo.png" alt="small-logo" class="small-logo">
+                            <a href="">ग्याजेट्स</a>
+                        </h2>
+                        <div class="arrow">
+                            <a href="">थप समाचार
+                            <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+    </div>
+
+    <!-- Gadgets -->
+    <section id="gadgets">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="image-text">
+                        <a href="">
+                            <div class="card text-white">
+                                <div class="image-wrapper">
+                                    <img src="images/mobile.png" alt="">
+                                    <div class="card-img-overlay text-white d-flex align-items-end p-1">
+                                        <div class="card-title">रियलमीको जिटी ६ टि नेपालमा सार्वजनिक</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="image-text">
+                        <a href="">
+                            <div class="card">
+                                <div class="image-wrapper">
+                                    <img src="https://techkagaj.com/wp-content/uploads/2024/07/Screenshot-2024-07-25-080703.png" alt="">
+                                    <div class="card-img-overlay d-flex align-items-end p-1 text-white">
+                                        <div class="card-title">द एआई पोट्रेट होनोर २०० मा विशेष अफरको घोषणा</div>
+                                    </div>
+                                </div>
+                                
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="gadgets-post">
+                        <div class="side-post">
+                            <div class="row g-0">
+                                <div class="col-md-5">
+                                    <a href=""><img src="https://techkagaj.com/wp-content/uploads/2023/09/Iphone-15.jpg" alt=""></a>
+                                </div>
+                                <div class="col-md-7">
+                                    <h3 class="title">
+                                        <a href="">आईफोन १५ सार्वजनिक : कति पर्छ मूल्य, के-के छन् विशेषताहरू ?</a>
+                                    </h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="side-post">
+                            <div class="row g-0">
+                                <div class="col-md-5">
+                                    <a href=""><img src="https://techkagaj.com/wp-content/uploads/2022/09/best-social-networking-sites.jpg" alt=""></a>
+                                </div>
+                                <div class="col-md-7">
+                                    <h3 class="title">
+                                        <a href="">अनधिकृतरुपमा सञ्चालित सामाजिक सञ्जाल बन्द गराउँदै एमाले</a>
+                                    </h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="side-post">
+                            <div class="row g-0">
+                                <div class="col-md-5">
+                                    <a href=""><img src="https://techkagaj.com/wp-content/uploads/2022/09/iphone-14-iphone-14-plus-hero-220907-geo.jpg" alt=""></a>
+                                </div>
+                                <div class="col-md-7">
+                                    <h3 class="title">
+                                        <a href=""> साढे १४ अर्बले घट्यो मोबाइल आयात</a>
+                                    </h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="side-post">
+                            <div class="row g-0">
+                                <div class="col-md-5">
+                                    <a href="">
+                                        <img src="https://techkagaj.com/wp-content/uploads/2022/12/mobile-phone.jpg" alt="">
+                                    </a>
+                                </div>
+                                <div class="col-md-7">
+                                    <a href="">
+                                        <h3 class="title">
+                                            <a href="">हराएका ३४६ मोबाइल फिर्ता</a>
+                                        </h3>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="khelkud">
+        <div class="container">
+            <div class="row g-1">
+                <div class="sec-title">
+                    <h2>
+                        <img src="images/penlike-logo.png" alt="small-logo" class="small-logo">
+                        <a href="">विजनेस</a>
+                    </h2>
+                    <div class="arrow">
+                        <a href="">थप समाचार
+                        <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="row g-1">
+                <div class="col-md-9 gx-2">
+                    <div class="row first-element">
+                        <div class="col-md-8 height-fix gx-2">
+                            <a href="">
+                            <img src="https://techkagaj.com/wp-content/uploads/2025/09/global-ime-1.jpg" alt="">
+                            </a>
+                        </div>
+
+                        <div class="col-md-4 right gr-2" style="background: #005a00; display: flex; align-items: center;">
+                            <h3 class="title">
+                            <a href="">ग्लोबल आइएमई बैंक युरो मनी अवार्ड फर एक्सलेन्स २०२५ मा बेस्ट बैंक अवार्डबाट सम्मानित</a>
+                            </h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 second-element">
+                    <div class="image-text">
+                            <a href="">
+                                <div class="card text-white">
+                                        <img src="https://techkagaj.com/wp-content/uploads/2025/07/Global-Ime-.jpg" alt="">
+                                        <div class="card-img-overlay">
+                                            <div class="card-title">ग्लोबल आइएमई बैंकका ग्राहकलाई अन्नपूर्ण न्यूरो अस्पतालमा १० प्रतिशत छुट</div>
+                                        </div>
+                                </div>
+                            </a>
+                        </div>    
+                    </div>
+            </div>
+
+        <div id="visible">
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="card">
+                        <div class="image-wrap">
+                            <img src="https://techkagaj.com/wp-content/uploads/2025/07/1751621315-GDrnz.jpg" alt="">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">ग्लोबल आइएमई क्यापिटलको “समुन्नत योजना २” म्युचुअल फन्ड असार २२ गतेदेखि निष्काशनमा , सस्तो, सुरक्षित र व्यावसायिक लगानीको अवसर</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card">
+                        <div class="image-wrap">
+                            <img src="https://techkagaj.com/wp-content/uploads/2025/07/Chandra-Dhakal-1751629822.jpg" alt="">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">बेलायती कम्पनीहरूलाई नेपालमा लगानी गर्न महासंघ अध्यक्ष ढकालको आग्रह</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card">
+                        <div class="image-wrap">
+                            <img src="https://techkagaj.com/wp-content/uploads/2025/06/Thumbnail_for_IME_Hospitality_Wgm7hMnz5j.jpg" alt="">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">ग्लोबल आइएमई बैंकका ग्राहकलाई आइएमई हस्पिटालिटी र इला होटल एण्ड रिसोर्टका सेवाहरुमा १५ प्रतिशतसम्म छुट</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card">
+                        <div class="image-wrap">
+                            <img src="https://techkagaj.com/wp-content/uploads/2025/06/Screenshot-2025-06-22-175648.jpg" alt="">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">हिमालयन एभरेष्ट इन्स्योरेन्सकी सिईओ अन्जु श्रेष्ठ सम्मानित</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    </section>
+
+<!-- 
+    FINTECH -->
+    <section id="fintech">
+        <div class="container">
+            <div class="row">
+                <div class="sec-title">
+                    <h2>
+                        <img src="images/penlike-logo.png" alt="small-logo" class="small-logo">
+                        <a href="">फिनटेक</a>
+                    </h2>
+                    <hr>
+                    <div class="arrow">
+                        <a href="">थप समाचार
+                        <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row fintect-photos g-0">
+                <!-- Card 1 -->
+                <div class="col-md-3">
+                    <div class="image-text">
+                        <div class="image-wrapper position-relative">
+                            <img src="https://techkagaj.com/wp-content/uploads/2024/09/WhatsApp-Image-2024-09-19-at-10.41.41.jpeg" alt="" class="img-fluid">
+                            <div class="card-img-overlay text-white d-flex align-items-end p-2">
+                                <div class="card-title">माईपेको दशैं मेला: स्कुटर देखि आइफोनसम्म जित्ने मौका</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-md-3">
+                    <div class="image-text">
+                        <div class="image-wrapper position-relative">
+                            <img src="https://techkagaj.com/wp-content/uploads/2024/04/IMG_7801.jpeg" alt="" class="img-fluid">
+                            <div class="card-img-overlay text-white d-flex align-items-end p-2">
+                                <div class="card-title">ग्लोबल आईएमई बैंकद्वारा ‘पैसा आउने, थपेर पाउने’ योजना सार्वजनिक</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-md-3">
+                    <div class="image-text">
+                        <div class="image-wrapper position-relative">
+                            <img src="https://techkagaj.com/wp-content/uploads/2024/03/IMepay.webp" alt="" class="img-fluid">
+                            <div class="card-img-overlay text-white d-flex align-items-end p-2">
+                                <div class="card-title">‘आइएमई पे’मार्फत रेमिट्यान्समा ५०० सम्म बोनस पाइने </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-md-3">
+                    <div class="image-text">
+                        <a href="">
+                            <div class="image-wrapper position-relative">
+                                <img src="https://techkagaj.com/wp-content/uploads/2024/02/WhatsApp-Image-2024-02-28-at-18.25.06.jpeg" alt="" class="img-fluid">
+                                <div class="card-img-overlay text-white d-flex align-items-end p-2">
+                                    <div class="card-title">ग्लोबल आइएमई बैंकका ३५ शाखाद्वारा एकसाथ वित्तीय साक्षरता कार्यक्रम आयोजना, चारहजार बढीको सहभागिता</div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+
+
+        </div>
+        </div>
+    </section>
+
+    <!-- TELECOM -->
+<section id="telecom">
+    <div class="container">
+
+        <!-- Section Title -->
+        <div class="row">
+            <div class="col-md-12">
+                <div class="sec-title d-flex justify-content-between align-items-center mb-3">
+                    <h2 class="d-flex align-items-center mb-0">
+                        <img src="images/penlike-logo.png" alt="small-logo" class="small-logo me-2">
+                        <a href="" class="text-success text-decoration-none">टेलिकम</a>
+                    </h2>
+                    <div class="arrow">
+                        <a href="" class="text-muted text-decoration-none">
+                            थप समाचार <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <hr>
+            </div>
+        </div>
+
+        <div class="row g-0">
+            <div class="col-md-9">
+                <div class="row g-0">
+                    <div class="col-md-8">
+                        <div class="telecom-image position-relative">
+                            <a href="#" class="text-decoration-none">
+                                <img src="https://techkagaj.com/wp-content/uploads/2024/09/NTC.jpg" alt="telecom" class="img-fluid rounded">
+                                <h3 class="title mt-2 text-dark">संविधान दिवसमा टेलिकमको ‘अफर’</h3>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Small Cards -->
+                    <div class="col-md-4">
+                        <div class="side-post d-flex mb-3">
+                            <div class="col-5 pe-2">
+                                <a href="#"><img src="https://techkagaj.com/wp-content/uploads/2021/09/nepal_telecom_ho_ljNBYxAs2H.jpg" alt="" class="img-fluid rounded"></a>
+                            </div>
+                            <div class="col-7 ps-2 d-flex align-items-start">
+                                <a href="#" class="card-title text-dark text-decoration-none">नेपाल टेलिकमको नेटवर्क समस्या समाधान</a>
+                            </div>
+                        </div>
+
+                        <div class="side-post d-flex mb-3">
+                            <div class="col-5 pe-2">
+                                <a href="#"><img src="https://techkagaj.com/wp-content/uploads/2025/07/5…162345498676_4625961097188864907_n_W8ZMvM6QcW.png" alt="" class="img-fluid rounded"></a>
+                            </div>
+                            <div class="col-7 ps-2 d-flex align-items-start">
+                                <a href="#" class="card-title text-dark text-decoration-none">नेपाल टेलिकमको ‘मनसुन अफर’ सार्वजनिक</a>
+                            </div>
+                        </div>
+
+                        <div class="side-post d-flex align-items-start mb-3">
+                            <div class="col-5 pe-2">
+                                <a href="#"><img src="https://techkagaj.com/wp-content/uploads/2025/06/nepal-telicom.jpg" alt="" class="img-fluid rounded"></a>
+                            </div>
+                            <div class="col-7 ps-2 d-flex">
+                                <a href="#" class="card-title text-dark text-decoration-none">लुलाङमा टेलिकमको मोबाइल फोन सेवा विस्तार</a>
+                            </div>
+                        </div>
+
+                        <div class="side-post d-flex align-items-start mb-3">
+                            <div class="col-5 pe-2">
+                                <a href="#"><img src="https://techkagaj.com/wp-content/uploads/2025/04/telephone-.jpg" alt="" class="img-fluid rounded"></a>
+                            </div>
+                            <div class="col-7 ps-2 d-flex">
+                                <a href="#" class="card-title text-dark text-decoration-none">सर्केगाडमा एक महिनादेखि टेलिफोन सेवा अवरुद्ध, जनजीवन प्रभावित</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="right-cardbox">
+                <div class="side-post d-flex align-items-start mb-3">
+                    <div class="col-5 pe-2">
+                        <a href="#"><img src="	https://techkagaj.com/wp-content/uploads/2025/04/TU-1.jpg" alt="" class="img-fluid rounded"></a>
+                    </div>
+                    <div class="col-7 ps-2 d-flex">
+                        <a href="#" class="card-title text-dark text-decoration-none">त्रिविमा प्रमाणपत्रका लागि अनलाइनबाटै निवेदन दिने सकिने</a>
+                    </div>
+                </div>
+                
+                <div class="side-post d-flex align-items-start mb-3">
+                    <div class="col-5 pe-2">
+                        <a href="#"><img src="https://techkagaj.com/wp-content/uploads/2025/03/twitter.jpeg" alt="" class="img-fluid rounded"></a>
+                    </div>
+                    <div class="col-7 ps-2 d-flex">
+                        <a href="#" class="card-title text-dark text-decoration-none">ट्विटरको ऐतिहासिक ब्लू बर्ड लोगो ३४ हजार डलरमा बिक्री</a>
+                    </div>
+                </div>
+                
+                <div class="side-post d-flex align-items-start mb-3">
+                    <div class="col-5 pe-2">
+                        <a href="#"><img src="https://techkagaj.com/wp-content/uploads/2024/10/ncell-techkagaj.jpg" alt="" class="img-fluid rounded"></a>
+                    </div>
+                    <div class="col-7 ps-2 d-flex ">
+                        <a href="#" class="card-title text-dark text-decoration-none">[EXCLUSIVE] एनसेलले यसरी लुटेको थियो ग्राहकबाट अर्बौ रकम: दर्जन गैर-कानूनी गतिविधि, पटक-पटक कारवाही</a>
+                    </div>
+                </div>
+                
+                <div class="side-post d-flex align-items-start mb-3">
+                    <div class="col-5 pe-2">
+                        <a href="#"><img src="https://techkagaj.com/wp-content/uploads/2022/08/esewa.jpg" alt="" class="img-fluid rounded"></a>
+                    </div>
+                    <div class="col-7 ps-2 d-flex ">
+                        <a href="#" class="card-title text-dark text-decoration-none">ईसेवाको कर्मचारी भएको भन्दै ठगी गर्ने पाँच पक्राउ</a>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- INTERNET -->
+<section id="internet">
+    <div class="container">
+        <!-- LOGO -->
+        <div class="row g-0">
+            <div class="col-md-9">
+                <div class="sec-title d-flex justify-content-between align-items-center mb-3">
+                    <h2 class="d-flex align-items-center mb-0">
+                        <img src="images/penlike-logo.png" alt="small-logo" class="small-logo me-2">
+                        <a href="" class="text-success text-decoration-none">इन्टरनेट</a>
+                    </h2>
+                    <div class="arrow">
+                        <a href="" class="text-muted text-decoration-none">
+                            थप समाचार <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+
+
+        <div class="row gy-1">
+            <div class="col-md-5">
+                <div class="row gy-5">
+
+                <div class="side-post d-flex align-items-start mb-3">
+                    <div class="col-4">
+                        <a href="#"><img src="https://techkagaj.com/wp-content/uploads/2025/09/vivo_zozVi53h4S.jpg" alt="" class="img-fluid rounded"></a>
+                    </div>
+                    <div class="col-8 ps-3 pe-4">
+                        <a href="#" class="card-title text-dark text-decoration-none">दशैं लक्षित अफरसहित भिभो र दराजबीच सहकार्य</a>
+                    </div>
+                </div>
+
+                <div class="side-post d-flex align-items-start mb-3">
+                    <div class="col-4">
+                        <a href="#"><img src="https://techkagaj.com/wp-content/uploads/2025/09/New_Project_40_DLxkmnPI7O_O2kowhGKnR.jpg" alt="" class="img-fluid rounded"></a>
+                    </div>
+                    <div class="col-8 ps-3 pe-4">
+                        <a href="#" class="card-title text-dark text-decoration-none">भायानेटको इन्टरनेट र टिभी सेवा आंशिक रूपमा पुनः सुरु</a>
+                    </div>
+                </div>     
+    
+                <div class="side-post d-flex align-items-start mb-3">
+                    <div class="col-4">
+                        <a href="#"><img src="	https://techkagaj.com/wp-content/uploads/2025/09/prithibisubba.jpg" alt="" class="img-fluid rounded"></a>
+                    </div>
+                    <div class="col-8 ps-3 pe-4">
+                        <a href="#" class="card-title text-dark text-decoration-none">‘फाइभ जी नेटवर्क’ कार्यान्वयन अतिआवश्यक छ : मन्त्री गुरुङ</a>
+                    </div>
+                </div>  
+
+            </div>
+
+            </div>
+
+
+            <div class="col-md-7">
+                <div class="image-text">
+                    <div class="image-wrapper position-relative">
+                        <img src="https://techkagaj.com/wp-content/uploads/2025/07/public-wifi_2OAXhBoH1m.jpg" alt="" class="img-fluid">
+                        <div class="card-img-overlay text-white d-flex align-items-end p-0">
+                            <div class="card-title">सार्वजनिक स्थानको वाईफाई प्रयोगमा नयाँ नियम: तपाईँको पहुँच र गोपनीयतामा कस्तो असर पर्ला?</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+            </div>
+        </div>
+        </div>
+    </div>
+</section>
+
+<section id="social-media">
+    <div class="container">
+
+    <div class="row gp-0">
+            <div class="col-md-9">
+                <div class="row gp-0">
+                    <div class="sec-title">
+                        <h2>
+                            <img src="images/penlike-logo.png" alt="small-logo" class="small-logo">
+                            <a href="">सोसल मिडिया</a>
+                        </h2>
+                        <hr>
+                        <div class="arrow">
+                            <a href="">थप समाचार
+                            <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                </div>
+            </div>
+            </div>
+        </div>
+
+    <div class="row first-row mb-5">
+        <div class="col-md-3">
+            <div class="card">
+                <img class="card-img-top" src="https://techkagaj.com/wp-content/uploads/2025/10/Photo-3-1.png" alt="Card image cap">
+                <div class="card-body p-0">
+                    <p class="card-text">चीनमा एआई प्रतिभाहरुको खोजी, रोजगार मेलामा घुइँचो</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card">
+                <img class="card-img-top" src="https://techkagaj.com/wp-content/uploads/2025/09/Screenshot_1_h78q3WvAGy.jpg" alt="Card image cap">
+                <div class="card-body p-0">
+                    <p class="card-text">एप्पलले सार्वजनिक गर्‍यो आईफोन १७ सिरिज</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card">
+                <img class="card-img-top" src="https://techkagaj.com/wp-content/uploads/2025/09/Screenshot-2025-09-07-225219.jpg" alt="Card image cap">
+                <div class="card-body p-0">
+                    <p class="card-text">रियलमीको नोट ७० सार्वजनिक : एकचोटी चार्ज गरेपछि दुई दिनसम्म चल्ने सुविधा</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row second-row">
+        <div class="col-md-3">
+                <div class="card">
+                    <img class="card-img-top" src="https://techkagaj.com/wp-content/uploads/2025/09/Screenshot-2025-09-04-143633.jpg" alt="Card image cap">
+                    <div class="card-body p-0">
+                        <p class="card-text">सूचीकृत नभएका सामाजिक सञ्जाल निष्क्रिय बनाउन मन्त्रालयको निर्देशन</p>
+                    </div>
+                </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card">
+                <img class="card-img-top" src="https://techkagaj.com/wp-content/uploads/2025/09/Melung-1536x864-1.png" alt="Card image cap">
+                <div class="card-body p-0">
+                    <p class="card-text">डिशहोम र मेलुङ थकालीबिच साझेदारी, डिशहोम ग्राहकलाई थकाली परिकारमा १०% छुट</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card">
+                <img class="card-img-top" src="https://techkagaj.com/wp-content/uploads/2025/09/Melung-1536x864-1.png" alt="Card image cap">
+                <div class="card-body p-0">
+                    <p class="card-text">दिनदिनै दशैं – सामसङ मोबाइलको चाडपर्व अफर, दुईगुना खुशी</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+</section>
+
+<section id="start-up">
+    <div class="container">
+        <div class="row">
+            <div class="sec-title d-flex justify-content-between align-items-center mb-4">
+                    <h2 class="d-flex align-items-center mb-0">
+                        <img src="images/penlike-logo.png" alt="small-logo" class="small-logo me-2">
+                        <a href="" class="text-white text-decoration-none">स्टार्टअप</a>
+                    </h2>
+                    <div class="arrow">
+                        <a href="" class="text-white text-decoration-none">
+                            थप समाचार <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+        </div>
+
+
+        <div class="row p-0">
+            <div class="col-md-3">
+                    <div class="card d-flex align-items-center px-3 py-3">
+                        <div class="card-body p-0">
+                            <img class="card-img-top" src="https://techkagaj.com/wp-content/uploads/2024/10/nvidia-and-apple.webp" alt="Card image cap">
+                            <p class="card-text">एनभिडियाले एप्पललाई पछि पार्दै विश्वकै महँगो कम्पनीको स्थानमा कब्जा जमायो</p>
+                        </div>
+                    </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card d-flex align-items-center px-3 py-3">
+                    <div class="card-body p-0">
+                        <img class="card-img-top" src="https://techkagaj.com/wp-content/uploads/2023/10/fest_.gif" alt="Card image cap">
+                        <p class="card-text">नेपाल स्टार्टअप फेस्ट २०२३ डिसेम्बरमा हुने, सहभागिताका लागि आवेदन खुला</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card d-flex align-items-center px-3 py-3">
+                    <div class="card-body p-0">
+                        <img class="card-img-top" src="https://techkagaj.com/wp-content/uploads/2023/01/startup-scaled.jpg" alt="Card image cap">
+                        <p class="card-text">स्टार्टअप कार्यविधि र परियोजना कर्जा छिट्टै कार्यान्वयन हुन्छः अर्थमन्त्री पौडेल</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card d-flex align-items-center px-3 py-3">
+                    <div class="card-body p-0">
+                        <img class="card-img-top" src="https://techkagaj.com/wp-content/uploads/2022/12/ICT-awards.jpg" alt="Card image cap">
+                        <p class="card-text">इन्फोडेभलपर्स आइसिटी अवार्ड २०२२ सम्पन्न, १४ विधा सम्मानित</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- AUTO-TAKE -->
+<section id="auto-take">
+    <div class="container">
+        <div class="row g-0">
+            <div class="sec-title d-flex justify-content-between align-items-center mb-4">
+                    <h2 class="d-flex align-items-center mb-0">
+                        <img src="images/penlike-logo.png" alt="small-logo" class="small-logo me-2">
+                        <a href="">स्टार्टअप</a>
+                    </h2>
+                    <div class="arrow">
+                        <a href="">
+                            थप समाचार <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+        </div>
+
+        <div class="row g-0">
+            <div class="col-md-4">
+                <div class="image-text">
+                    <div class="image-wrapper">
+                        <img src="https://techkagaj.com/wp-content/uploads/2025/10/Image-1-1.jpg" alt="" class="img-fluid">
+                        <div class="card-img-overlay text-white d-flex align-items-end p-0">
+                            <div class="card-title">एमएडब्लु वृद्धिले आउँदो शुक्रबारबाट आयोजना गर्दैछ नेपालकै ठूलो एक्सचेन्ज मेला</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="image-text">
+                    <div class="image-wrapper">
+                        <img src="https://techkagaj.com/wp-content/uploads/2025/09/4_X6d6evMCnu-scaled.jpg" alt="" class="img-fluid">
+                        <div class="card-img-overlay text-white d-flex align-items-end p-0">
+                            <div class="card-title">चार्जिङ स्टेसनमार्फत युवालाई रोजगारी सिर्जना गर्न सकिन्छ : मन्त्री घिसिङ</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="row auto-take-first g-0">
+                    <div class="image-text">
+                    <div class="image-wrapper">
+                        <img src="https://techkagaj.com/wp-content/uploads/2025/10/Image-1-1.jpg" alt="" class="img-fluid">
+                        <div class="card-img-overlay text-white d-flex align-items-end p-0">
+                            <div class="card-title">एमएडब्लु वृद्धिले आउँदो शुक्रबारबाट आयोजना गर्दैछ नेपालकै ठूलो एक्सचेन्ज मेला</div>
+                        </div>
+                    </div>
+                </div>
+                </div> 
+
+                <div class="row auto-take-second g-0">
+                    <div class="image-text">
+                    <div class="image-wrapper">
+                        <img src="https://techkagaj.com/wp-content/uploads/2025/10/Image-1-1.jpg" alt="" class="img-fluid">
+                        <div class="card-img-overlay text-white d-flex align-items-end p-0">
+                            <div class="card-title">एमएडब्लु वृद्धिले आउँदो शुक्रबारबाट आयोजना गर्दैछ नेपालकै ठूलो एक्सचेन्ज मेला</div>
+                        </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<section id="footer">
+    <div class="container">
+        <div class="row footer-content g-0">
+            <div class="col-md-4">
+                <div class="footer-header">
+                    <a href="#"><h3>Tech Kagaj</h3></a>
+                </div>
+                <p class="description">Tech Kagaj is a technology portal dedicated to bringing the latest news, reviews, and insights from the world of technology. Our team of experienced writers and industry experts are passionate about staying up-to-date on the latest developments in the tech industry and sharing that knowledge with our readers.</p>
+                <p class="content">फोन: <a href=""> 01-5244366, 9851148565</a></p>
+                <p class="content">इमेल: <a href="">techkagaj@gmail.com, info@techkagaj.com</a></p>
+                <p class="content">ठेगाना: <a href="">नयाँ बानेश्वर, काठमाडौँ    </a></p>
+            </div>
+
+            <div class="col-md-5">
+                <div class="row mid-footer g-0">
+                    <div class="footer-header"><a href="#"><h3>उपयोगी लिंकहरु</h3></a></div>
+                        <div class="col-md-4">
+                            <p class="content2"><a href="#">गृहपृष्ठ</a></p>
+                            <p class="content2"><a href="#">टेक अपडेट</a></p>
+                            <p class="content2"><a href="#">टिप्स</a></p>
+                            <p class="content2"><a href="#">रिभ्यू</a></p>
+                            <p class="content2"><a href="#">टेलिकम</a></p>
+                            <p class="content2"><a href="#">इन्टरनेट</a></p>
+                        </div>
+
+                        <div class="col-md-4">
+                            <p class="content2"><a href="#">ग्याजेट्स</a></p>
+                            <p class="content2"><a href="#">टेक्नोलोजी</a></p>
+                            <p class="content2"><a href="#">सोसल मिडिया</a></p>
+                            <p class="content2"><a href="#">स्टार्टअप</a></p>
+                            <p class="content2"><a href="#">अटो टेक</a></p>
+                            <p class="content2"><a href="#">फिनटेक</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="footer-advertisement">
+                    <div class="advertisement-content">
+                        <div class="header"><h3>विज्ञापनको लागि</h3>
+                            <a class="advert-subhead" href="#">Tech Kagaj</a>
+                            <p class="end-content">इमेल: <a href="#" class="email">advertise@techkagaj.com</a></p>
+                            <p class="end-content">फोन: <a href="#"class="phone">01-5244366, 9851148565</a></p>    
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+    </div>
+</section>
+
+<section id="footer-mid-section">
+    <div class="container">
+        <div class="row mid-footer g-0">
+        <div class="mid-footer-content">
+            
+            <!-- Left side -->
+            <div class="mid-part1">
+            <div class="mid-footer-logo">
+                <div class="col-md-4 footer-logo">
+                    <a href="/"><img src="	https://techkagaj.com/wp-content/uploads/2024/02/Group.png" class="img-fluid" alt="techkagajlogo" width="290px"></a>
+                </div>
+            </div>
+            <div class="suchana-wrapper">
+            <div class="mid-footer-suchana"><p>सूचना विभाग दर्ता नं.:</p><a href="#">२९६१-२०७८/७९</a></div>
+            <div class="mid-footer-suchana"><p>प्रेस काउन्सिल दर्ता नं.:</p><a href="#">२९५३</a></div>
+            <div class="mid-footer-suchana"><p>प्रबन्ध सन्चालक</p><a href="#">सुदर्शन बुढाथोकी</a></div>
+            <div class="mid-footer-suchana"><p>सम्पादक</p><a href="#">बिकाश अर्याल</a></div>
+            </div>
+
+            </div>
+
+            <!-- Right sideeeeeee -->
+            <div class="mid-part2">
+            <ul>
+                <li><div class="define-space"><a href="#"><img src="https://techkagaj.com/wp-content/uploads/2024/09/youtube.svg" alt=""></a></div></li>
+                <li><div class="define-space"><a href="#"><img src="https://techkagaj.com/wp-content/uploads/2024/09/facebook.svg" alt=""></a></div></li>
+                <li><div class="define-space"><a href="#"><img src="https://techkagaj.com/wp-content/uploads/2024/09/insta.svg" alt=""></a></div></li>
+                <li><div class="define-space"><a href="#"><img src="https://techkagaj.com/wp-content/uploads/2024/09/linkedin.svg" alt=""></a></div></li>
+                <li><div class="define-space"><a href="#"><img src="https://techkagaj.com/wp-content/uploads/2024/09/twitter.svg" alt=""></a></div></li>
+                <li><div class="define-space"><a href="#"><img src="https://techkagaj.com/wp-content/uploads/2024/09/tiktok.svg" alt=""></a></div></li>
+            </ul>
+            </div>
+        </div>
+        </div>
+    </div>
+</section>
+
+<section id="footer-end">
+    <div class="container g-0">
+        <div class="row end-footer-content">
+            <div class="col-md-6 end-part1 px-0">
+    <div class="inline-group">
+        <p class="text">© 2021-2024</p>
+        <a href="#" class="social-link">Tech Kagaj</a>
+        <p class="text">सर्वाधिकार सुरक्षित</p>
+    </div>
+</div>
+
+<div class="col-md-6 end-part2 px-5 dflex justify-content-end">
+    <div class="inline-group">
+        <p class="poweredby">Powered By:</p>
+        <a href="#">
+            <img src="https://techkagaj.com/wp-content/uploads/2023/10/kantipur.svg" alt="">
+        </a>
+    </div>
+</div>
+
+        </div>
+    </div>
+</section>
+</body>
+</html>
